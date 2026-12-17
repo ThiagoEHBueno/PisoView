@@ -1,0 +1,1 @@
+/// <reference types="nativewind/types" />npx expo start --clear
